@@ -1,0 +1,1 @@
+To learn how to use the library, see the [Tutorial](https://github.com/bitwizeshift/DataTranslator/wiki/Tutorial) and [How to Write a Translation Scheme](https://github.com/bitwizeshift/DataTranslator/wiki/How-to-Write-a-Translation-Scheme)
